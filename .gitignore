@@ -1,0 +1,23 @@
+# Output figures
+plots/
+
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.venv/
+*.egg-info/
+
+# Large data (never commit NetCDF files)
+*.nc
+data/

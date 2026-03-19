@@ -1,0 +1,16 @@
+name: ssp-comparison
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.14
+  - xarray
+  - netcdf4
+  - dask
+  - numpy
+  - scipy
+  - matplotlib
+  - cartopy
+  - jupyterlab
+  - ipywidgets
+  - cmocean
